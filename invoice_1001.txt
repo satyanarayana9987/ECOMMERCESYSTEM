@@ -1,0 +1,5 @@
+Customer: Guest
+Subtotal: 20.0
+Discount: 2.0
+GST: 3.2399999999999998
+Total: 21.24
